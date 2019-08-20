@@ -16,6 +16,8 @@ All POST requests should use the header Content-type: application/json along wit
 
 Failures will normally respond with a non-200 error code, usually 400 for errors in the request, or 500 for internal issues.
 
+It's highly recommended that each GET request should include the `limit` parameter. The response will contain the paginated results, and how to obtain the next/previous page.
+
 ## Support
 Please contact us through support@vitruvi.cc if you have any questions or concerns!
 
