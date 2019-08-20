@@ -1,6 +1,6 @@
 # Address
 The APIs available to each `workspace` are available at `https://<workspace>.api.vitruvi.cc` having to have a valid user to view them.
-For example: `https://training.api.vitruvi.cc`
+For example: (https://training.api.vitruvi.cc)
 
 # API schema
 Vitruvi publishes an OpenAPI schema of the available APIs on each `workspace`, with the parameters and verbs available.
