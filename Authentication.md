@@ -1,6 +1,6 @@
 Vitruvi currently supports 3 different authentication methods.
 
-## JSON Web Token (JWT) 
+## 1. JSON Web Token (JWT) 
 When it's possible, the client using Vitruvi APIs should use JWT tokens for authentication. This token is passed on each request on the `Authentication` header with `JWT` on front:
 `Authorization: JWT <Token>`
 
@@ -16,11 +16,11 @@ To refresh the JWT token, the clients needs to send a POST with the refresh toke
 
 receiving an updated token if the token provided is still within the refresh window.
 
-## Access Token 
+## 2. Access Token 
 Access token are encrypted tokens that are created by support for special use cases, they don't expire unless a manual expiration is done by the support team. 
 Useful for service integrations that don't have capabilities to get a new token on each session. They are passed on each request with the `Authentication` header with `Bearer` on front:
 `Authorization: Bearer <Token>`
 
-## Basic Authentication
+## 3. Basic Authentication
 Although is not recommended for API usage, all APIs support basic authentication, using email and password. This is particular useful for integrations where tokens are not supported.
 
