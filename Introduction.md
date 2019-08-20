@@ -1,7 +1,7 @@
 # Vitruvi SDK
 
 ## API Overview
-Vitruvi uses a RESTful API to interact with its services. It uses standard HTTP requests responds with JSON objects.
+Vitruvi uses a RESTful API to interact with its services. It uses standard HTTP requests and responses with JSON objects.
 
 ## Making Requests
 Vitruvi uses simple HTTP requests with RESTful verbs (GET, POST, DELETE) to send and retrieve data. Authentication and authorization for requests is handled via basic HTTP authentication, JWT tokens (recommended) or access tokens.
