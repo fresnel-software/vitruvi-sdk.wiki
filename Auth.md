@@ -1,7 +1,7 @@
-Vitruvi currently supports 3 different authentication methods.
+Vitruvi currently supports 3 different auth methods.
 
 ## 1. JSON Web Token (JWT) 
-When it's possible, the client using Vitruvi APIs should use JWT tokens for authentication. This token is passed on each request on the `Authentication` header with `JWT` on front:
+When it's possible, the client using Vitruvi APIs should use JWT tokens for authentication. This token is passed on each request on the `Authorization` header with `JWT` on front:
 `Authorization: JWT <Token>`
 
 ### Obtaining a new JWT token
