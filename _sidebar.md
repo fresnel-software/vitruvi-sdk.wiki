@@ -3,7 +3,7 @@
 [Vitruvi Integration Overview](Home.md)
 
 **APIs**
-- [Overview](APIs/API_Intro.md)
+- [[Overview|APIs/API_Intro.md]]
 - [Authentication](APIs/Auth.md)
 - [Available APIs](APIs/Available-APIs.md)
 
