@@ -4,7 +4,7 @@
 
 **APIs**
 * [[Overview|APIs/API_Intro.md]]
-* [Authentication](APIs/Auth.md)
+* [Authentication](./APIs/Auth.md)
 * [Available APIs](APIs/Available-APIs.md)
 
 **Integrating with Power Query**
