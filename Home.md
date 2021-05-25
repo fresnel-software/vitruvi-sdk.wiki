@@ -1,23 +1,18 @@
-# Vitruvi SDK
+# Vitruvi Integration
 
-## API Overview
+Vitruvi data integration is provided through an open but secured set of RESTful web APIs. These APIs can be used for many purposes but are primarily used for ETL tools, integrating with ERP systems and for reporting through tools such as Power Query for Excel, Power BI.
+
+This document is split into separate sections to assist Vitruvi with the most common user cases. 
+
+**The intention of this document is not to be a complete resouce for the underlying technologies, but rather to highlight specific common use cases for interacting with Vitruvi.**
+
+## APIs
 Vitruvi uses a RESTful API to interact with its services. It uses standard HTTP requests and responses with JSON objects.
 
-## Making Requests
-Vitruvi uses simple HTTP requests with RESTful verbs (GET, POST, DELETE) to send and retrieve data. Authentication and authorization for requests is handled via basic HTTP authentication, JWT tokens (recommended) or access tokens.
+## Power Query
+Tools such as Power BI, Excel and Microsoft Power Apps all use Power Query as a tool to retrieve and pre-process data prior to passing it in to applications like Excel or Power BI. It is often descripbed as a data transformation and data preparation engine.
 
-GET or DELETE requests will usually include the identifier as part of the URL address. For example, retrieving information for a specific Work Item:
-`/api/v1/wbs/work_items/{id}/`
+_As of Excel 2016, Power Query is included automatically with the Excel installation. Prior to Excel 2016 it was a standalone installation._
 
-Optional parameters will usually use a querystring key/value parameter after the URL. For example, getting the first 50 Work Items of a specific Work Order (Id=135 in this case):
-`/api/v1/wbs/work_items/?limit=50&offset=0&work_order=135`
-
-All POST requests should use the header Content-type: application/json along with any required data using a raw JSON-formatted body. POST requests do not generally accept form style key-value requests.
-
-Failures will normally respond with a non-200 error code, usually 400 for errors in the request, or 500 for internal issues.
-
-It's highly recommended that each GET request should include the `limit` parameter. The response will contain the paginated results, and how to obtain the next/previous page.
-
-## Support
-Please contact us through support@vitruvi.cc if you have any questions or concerns!
+Power Query can be used to get Vitruvi data into tables in Excel and Power BI for further reporting and analysis.
 
