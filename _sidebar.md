@@ -1,6 +1,6 @@
 # Vitruvi Integration Wiki
 
-[Vitruvi Integration Overview](Vitruvi%20Integration%20Overview)
+[Vitruvi Integration Overview](Home)
 
 **APIs**
 - [Overview](API%20Overview)
