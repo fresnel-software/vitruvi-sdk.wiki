@@ -3,7 +3,7 @@
 [Vitruvi Integration Overview](Home)
 
 **APIs**
-- [Overview](API Overview)
+- [Overview](API%20Overview)
 - [Authentication](API Authentication)
 - [Available APIs](Available APIs)
   - [_Query APIs](Query APIs)
