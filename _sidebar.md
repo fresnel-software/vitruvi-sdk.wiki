@@ -12,12 +12,12 @@
 - [Filtering](API%20Filtering)
 - [Paging](API%20Paging)
 - [Custom Fields](Custom%20Fields)
-- [Profile vs. Accounts](Profile%20vs%20Accounts)
+- [Profiles vs. Accounts](Profiles%20vs%20Accounts)
 - [Additional Resources](API%20Resources)
 
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)
-- [Custom Fields](Power%20Query%20Custom%20ields)
+- [Custom Fields](Power%20Query%20Custom%20Fields)
 - [Working with Regions](Power%20Query%20Flattening%20Regions)
 - [Handling Paging](Power%20Query%20Handling%20Paging)
 - [Performance](Power%20Query%20Performance)
