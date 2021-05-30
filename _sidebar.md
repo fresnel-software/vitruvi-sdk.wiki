@@ -3,17 +3,17 @@
 [Vitruvi Integration Overview](Home)
 
 **APIs**
-- [[Overview](API_Overview)
-- [Authentication](API_Auth)
-- [Available APIs](API_Available-APIs)
-  - [_Query APIs](API_Query_APIs)
-  - [Raw APIs](API_Raw-APIs)
-- [Field Selection](API_Field_selection)
-- [Filtering](API_Filtering)
-- [Paging](API_Paging)
-- [Custom Fields](API_Custom_Fields)
-- [Profile vs. Account](API_Profile_vs_account)
-- [Additional Resources](API_Resources)
+- [Overview](API Overview)
+- [Authentication](API Authentication)
+- [Available APIs](Available APIs)
+  - [_Query APIs](Query APIs)
+  - [Raw APIs](Raw APIs)
+- [Field Selection](API Field Selection)
+- [Filtering](API Filtering)
+- [Paging](API Paging)
+- [Custom Fields](Custom Fields)
+- [Profile vs. Accounts](Profile vs Accounts)
+- [Additional Resources](API Resources)
 
 **Integrating with Power Query**
 - [Overview](PQ_Overview)
