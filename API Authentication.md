@@ -1,4 +1,3 @@
-# Authentication
 
 Vitruvi currently supports 3 different auth methods.
 

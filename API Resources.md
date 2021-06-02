@@ -1,4 +1,3 @@
-# Resources
 
 There are many great tools for working with web APIs and other web traffic. 
 

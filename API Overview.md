@@ -1,4 +1,3 @@
-# Vitruvi API Overview
 
 Vitruvi uses a RESTful API to interact with its services. It uses standard HTTP requests and responses with JSON objects.
 

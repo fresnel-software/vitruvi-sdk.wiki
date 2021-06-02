@@ -6,8 +6,6 @@
 - [Overview](API%20Overview)
 - [Authentication](API%20Authentication)
 - [Available APIs](Available%20APIs)
-  - [_Query APIs](Query%20APIs)
-  - [Raw APIs](Raw%20APIs)
 - [Field Selection](API%20Field%20Selection)
 - [Filtering](API%20Filtering)
 - [Paging](API%20Paging)
