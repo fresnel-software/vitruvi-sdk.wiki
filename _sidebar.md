@@ -11,6 +11,7 @@
 - [Paging](API%20Paging)
 - [Custom Fields](Custom%20Fields)
 - [Profiles vs. Accounts](Profiles%20vs%20Accounts)
+- [Upload designs programmatically](Upload-design-programmatically)
 - [Additional Resources](API%20Resources)
 
 **Integrating with Power Query**
