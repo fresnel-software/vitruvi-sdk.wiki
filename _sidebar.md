@@ -13,6 +13,12 @@
 - [Profiles vs. Accounts](Profiles%20vs%20Accounts)
 - [Additional Resources](API%20Resources)
 
+**Scripting**
+- [Overview](Scripting%20Overview)
+- [Custom Actions](Scripting%20Custom%20Actions)
+- [Events](Scripting%20Events)
+- [Service Hooks](Scripting%20Service%20Hooks)
+
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)
 - [Custom Fields](Power%20Query%20Custom%20Fields)
