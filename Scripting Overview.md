@@ -1,12 +1,11 @@
-# Overview
 
 Scripts are powerful and fast as they run on Vitruvi's servers and can access data and perform actions far quicker than calling remote APIs.
 
 Aside from performance, the other advantage of scripts are they are very tightly integrated with Vitruvi so that they can be triggered automatically upon certain actions in the application. These include:
 
-- [Custom actions](Scripting%20Custom%20Actions) - Scripts that are added to drop down menus in Vitruvi in the item grids.
-- [Events](Scripting%20Events) - Scripts that are triggered automatically when data in Vitruvi is added, updated or deleted.
-- [Service Hooks](Scripting%20Service%20Hooks) - Scripts that get executed on a set schedule or triggered from an external API call.
+- [Custom actions](Custom%20Action%20Scripts) - Scripts that are added to drop down menus in Vitruvi in the item grids.
+- [Events](Event%20Scripts) - Scripts that are triggered automatically when data in Vitruvi is added, updated or deleted.
+- [Service Hooks](Service%20Hook%20Scripts) - Scripts that get executed on a set schedule or triggered from an external API call.
 
 When thinking about requesting a script, it is important to think carefully about the steps that you would like it to perform and the data it will need to complete that automation. 
 

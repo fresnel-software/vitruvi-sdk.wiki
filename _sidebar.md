@@ -16,9 +16,9 @@
 
 **Scripting**
 - [Overview](Scripting%20Overview)
-- [Custom Actions](Scripting%20Custom%20Actions)
-- [Events](Scripting%20Events)
-- [Service Hooks](Scripting%20Service%20Hooks)
+- [Custom Actions](Custom%20Action%20Scripts)
+- [Events](Event%20Scripts)
+- [Service Hooks](Service%20Hook%20Scripts)
 
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)

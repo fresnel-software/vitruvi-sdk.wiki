@@ -1,4 +1,3 @@
-# Custom Action Scripts
 
 Custom actions expose additional menu options on the user interface to allow a user to execute a script. 
 

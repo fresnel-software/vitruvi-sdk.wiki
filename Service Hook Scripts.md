@@ -1,4 +1,3 @@
-# Service Hook Scripts
 
 Service hooks are used to create custom API endpoints in Vitruvi. When created, a new API endpoint will be available in Vitruvi in the form of a POST API with the path:
 

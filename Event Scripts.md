@@ -1,4 +1,3 @@
-# Event Scripts
 
 Event scripts are automatically triggered in the system when data is altered. These types of scripts are not explicitly run by the user in any way.
 
