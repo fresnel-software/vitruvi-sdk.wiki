@@ -14,6 +14,7 @@ When thinking about requesting a script, it is important to think carefully abou
 
 ## Vitruvi's 7 Steps to Scripting Ecstacy
 <br>
+
 1. Scripts cannot prompt the user for additional data, so the data will have to exist in the items it is operating on, or it will have to be configured (hard coded) inside the script.<br><br>
 1. Scripts can automate any workflow or data changes in the system, **as long as the action can also be performed in the application itself.**  <br> <br> Scripts are not magic! If an action cannot be performed in the UI, it is unlikely it will be able to be scripted. For example, in the user interface you cannot move a Production Report from approved back to submitted - a script also cannot perform that action as the workflow is prohibited by the core application.<br><br>When defining the script requirements, try to speak in the same terms as how you would perform the action if guiding someone through the user interface to do the same thing. If it isn't clear how to do the actions manually, it probably won't be enough detail for the script writer to code the script.<br><br>
 1. When defining the script request, be specific about what data fields you are referring to in the automation script. For example, provide screenshots of the application with labels and arrows pointing to the fields that you want to read from or push data into. <br><br>
