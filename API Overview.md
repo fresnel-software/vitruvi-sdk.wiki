@@ -14,6 +14,6 @@ All POST requests should use the header Content-type: application/json along wit
 
 Failures will normally respond with a non-200 error code, usually 400 for errors in the request, or 500 for internal issues.
 
-__Note that 500 errors are most commonly a result of bad syntax in the [filter criteria](Filtering.md) or in the [field selection](Field_selection.md) query parameters. 
+__Note that 500 errors are most commonly a result of bad syntax in the [filter criteria](API%20Filtering.md) or in the [field selection](API%20Field%20Selection.md) query parameters. 
 
-It's highly recommended that each GET request should include the [`limit`](Paging.md) parameter. The response will contain the paginated results, and how to obtain the next/previous page.
+It's highly recommended that each GET request should include the [`limit`](API%20Paging.md) parameter. The response will contain the paginated results, and how to obtain the next/previous page.

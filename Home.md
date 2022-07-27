@@ -12,7 +12,7 @@ Vitruvi uses a RESTful API to interact with its services. It uses standard HTTP 
 ## Power Query
 Tools such as Power BI, Excel and Microsoft Power Apps all use Power Query as a tool to retrieve and pre-process data prior to passing it in to applications like Excel or Power BI. It is often descripbed as a data transformation and data preparation engine.
 
-_As of Excel 2016, Power Query is included automatically with the Excel installation. Prior to Excel 2016 it was a standalone installation._
+_As of Excel 2016, Power Query is included with the Excel installation. Prior to Excel 2016 it was a standalone installation that needed to be downloaded directly from Microsoft._
 
 Power Query can be used to get Vitruvi data into tables in Excel and Power BI for further reporting and analysis.
 
