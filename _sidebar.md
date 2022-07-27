@@ -20,7 +20,14 @@
 - [_Query API Filtering](API%20Filtering%20Query%20APIs.md)
 - [Custom Fields](Custom%20Fields)
 - [Profiles vs. Accounts](Profiles%20vs%20Accounts)
+- [Upload designs programmatically](Upload-design-programmatically)
 - [Additional Resources](API%20Resources)
+
+**Scripting**
+- [Overview](Scripting%20Overview)
+- [Custom Actions](Custom%20Action%20Scripts)
+- [Events](Event%20Scripts)
+- [Service Hooks](Service%20Hook%20Scripts)
 
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)
