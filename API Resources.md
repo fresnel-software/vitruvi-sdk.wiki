@@ -3,7 +3,7 @@ There are many great tools for working with web APIs and other web traffic.
 
 **Fresnel does not license, endorse or warrant any of these tools, however they are documented here as a suggested option for users trying to diagnose errors or performance issues.**
 
-**Fresnel does not license any of these tools for client use. However, at the time of writing, all tools offered a zero cost edition of their product. Please read the necessary license requirements for each tool.**
+**Fresnel does not license any of these tools for client use. At the time of writing, all tools mentioned here offered a zero cost edition of their product. Please read the necessary license requirements for each tool.**
 
 The use of these tools can assist users in identifying whether a particular issue is due to the way the API is being called, the API itself not working or if there is a problem with the client application.
 
