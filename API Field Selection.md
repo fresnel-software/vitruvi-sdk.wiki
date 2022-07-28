@@ -1,4 +1,3 @@
-# Field Selection 
 
 For both raw APIs and _query APIs, field selection is achieved with the use of the *fields* parameter.
 

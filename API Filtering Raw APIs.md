@@ -1,4 +1,3 @@
-# Raw API filtering
 
 Filtering results using the *raw* APIs is achieved with additional key-value pairs added to the query parameters. Each key is simply the field that you wish to filter on.
 

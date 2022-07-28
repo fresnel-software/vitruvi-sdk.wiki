@@ -1,7 +1,5 @@
 
 
-# Raw API Models
-
 When calling the raw APIs, the syntax is in the form  
 
 `/api/v1/raw/{app_name}/{model_name}`

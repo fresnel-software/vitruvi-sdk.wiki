@@ -33,7 +33,7 @@ Query APIs are useful when trying to get results around a particular entity type
 
 As they are pre-joined they offer a very simply way of getting all the information related to those items, however this comes with the cost of an increased payload. 
 
-When using these queries, pay particular attention to the [[page size||API%20Paging]] and [[field selection|API%20Field%20Selection]] in order to control the total payload to improve performance.
+When using these queries, pay particular attention to the [page size](API%20Paging) and [field selection](API%20Field%20Selection) in order to control the total payload to improve performance.
 
 Some examples of the query endpoints are
 

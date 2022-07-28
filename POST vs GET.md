@@ -1,4 +1,3 @@
-# Using POST vs. GET to Query
 
 Most of the APIs that support update operations will include the standard GET, PUT, PATCH, DELETE verbs and these are documented in the OpenAPI documentation.
 

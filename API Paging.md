@@ -1,4 +1,3 @@
-# Paging
 
 Paging is the process of breaking up the query set returned from the API call into pages of one or more records. Multiple pages of data will need to be combined on the client side to produce the full data set.
 

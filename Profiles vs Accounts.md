@@ -1,4 +1,3 @@
-# Profile vs. Account
 
 While primarily an issue when issuing the **raw** APIs rather than the **_query** APIs, there can be some confusion when dealing with values that represent the ID of an individual rather than the name. 
 

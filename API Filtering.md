@@ -1,5 +1,3 @@
-# Filtering
-
 ## Filtering with Datetime Fields
 
 Datetime field filters can be a little tricky and may not always behave as intended.
@@ -21,9 +19,9 @@ For example a filter criteria like `modified='2022-01-01'` will be treated as `m
 
 ## Filtering Raw APIs
 
-For details on using filters for the *raw* API endpoint, see [Filtering Raw APIs](API%20Filtering%20Raw%20APIs.md).
+For details on using filters for the *raw* API endpoint, see [Filtering Raw APIs](API%20Filtering%20Raw%20APIsd).
 
 ## Filtering _Query APIs
 
-For details on using filters for the *_query_* API endpoints, see [Filtering _Query APIs](API%20Filtering%20Query%20APIs.md).
+For details on using filters for the *_query_* API endpoints, see [Filtering _Query APIs](API%20Filtering%20Query%20APIs).
 
