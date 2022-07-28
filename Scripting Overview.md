@@ -1,5 +1,5 @@
 
-Scripts are powerful and fast as they run on Vitruvi's servers and can access data and perform actions far quicker than calling remote APIs.
+Scripts are powerful and fast as they run on Vitruvi's servers and can access data and perform actions far quicker than calling [remote APIs](API%20Overview).
 
 Aside from performance, the other advantage of scripts are they are very tightly integrated with Vitruvi so that they can be triggered automatically upon certain actions in the application. These include:
 
