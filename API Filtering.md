@@ -19,7 +19,7 @@ For example a filter criteria like `modified='2022-01-01'` will be treated as `m
 
 ## Filtering Raw APIs
 
-For details on using filters for the *raw* API endpoint, see [Filtering Raw APIs](API%20Filtering%20Raw%20APIsd).
+For details on using filters for the *raw* API endpoint, see [Filtering Raw APIs](API%20Filtering%20Raw%20APIs).
 
 ## Filtering _Query APIs
 
