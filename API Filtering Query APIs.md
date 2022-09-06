@@ -2,14 +2,14 @@
 Filtering results using the *_query_* APIs is achieved with the use of the `$filter` parameter. As the `$filter` parameter can become quite long, it is recommended that these APIs are called using the POST method rather than the GET method described [here](POST%20vs%20GET).
 
 ```
-https://quanta-uat.api.vitruvi.cc/api/v1/invoicing/invoices_query?limit=1000&offset=0&$filter=id eq 9
+https://my_workspace.api.vitruvi.cc/api/v1/invoicing/invoices_query?limit=1000&offset=0&$filter=id eq 9
 ```
 will filter the results so that only the item with id 9 is returned. 
 
 Additional operators can be used and filter criteria can be compounded using expressions.
 
 ```
-https://quanta-uat.api.vitruvi.cc/api/v1/invoicing/invoices_query?limit=1000&offset=0&$filter=status in ('pending','invoiced') and (modified lt '2021-02-01T00:00:00-03:00' or modified gt '2021-04-01T00:00:00-03:00')
+https://my_workspace.api.vitruvi.cc/api/v1/invoicing/invoices_query?limit=1000&offset=0&$filter=status in ('pending','invoiced') and (modified lt '2021-02-01T00:00:00-03:00' or modified gt '2021-04-01T00:00:00-03:00')
 ```
 will filter the results so that only the items with a status of pending or invoiced AND with a modified date of either before Feb 1, 2021 or after April 1, 2021 will be returned.
 
