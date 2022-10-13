@@ -37,9 +37,33 @@ When using these queries, pay particular attention to the [page size](API%20Pagi
 
 Some examples of the query endpoints are
 
-`/api/v1/wbs/work_items_query`
-
+### Engineering
 `/api/v1/engineering/design_elements_query`
+`/api/v1/engineering/design_elements_work_items_query`
+`/api/v1/engineering/limited_design_elements_query`
+
+### WBS
+`/api/v1/wbs/work_packages_query`
+`/api/v1/wbs/work_orders_query`
+`​/api​/v1​/wbs​/work_items_query`
+`/api/v1/wbs/work_item_quantities_query`
+
+### Production
+`/api/v1/production/production_reports_query`
+`/api/v1/production/production_report_grid_query`
+
+### Timesheets
+`/api/v1/time_keeping/timesheets_query`
+`/api/v1/time_keeping/timesheet_lines_query`
+
+### Invoicing
+`/api/v1/invoicing/invoice_items_query`
+`/api/v1/invoicing/invoices_query`
+
+### Ticketing
+`/api/v1/ticketing/tickets_query`
+
+
 
 # Raw APIs
 

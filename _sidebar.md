@@ -31,9 +31,8 @@
 
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)
+- [Vitruvi Functions](Power%20Query%20Vitruvi%20Functions)
 - [Custom Fields](Power%20Query%20Custom%20Fields)
 - [Working with Regions](Power%20Query%20Flattening%20Regions)
-- [Handling Paging](Power%20Query%20Handling%20Paging)
 - [Performance](Power%20Query%20Performance)
-- [Useful Functions](Power%20Query%20Useful%20Functions)
 - [Additional Resources](Power%20Query%20Resources)
