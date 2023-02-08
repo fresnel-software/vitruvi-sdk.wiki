@@ -2,9 +2,6 @@
 
 [Vitruvi Integration Overview](Home)
 
-**Scripting**
- - [Overview](Scripting%20Overview)
-
 
 **APIs**
 - [Overview](API%20Overview)
@@ -16,9 +13,8 @@
 - [Paging](API%20Paging)
 - [Field Selection](API%20Field%20Selection)
 - [Filtering](API%20Filtering)
-- [Raw API Filtering](API%20Filtering%20Raw%20APIs)
-- [_Query API Filtering](API%20Filtering%20Query%20APIs)
-- [Custom Fields](Custom%20Fields)
+  - [Raw API Filtering](API%20Filtering%20Raw%20APIs)
+  - [_Query API Filtering](API%20Filtering%20Query%20APIs)
 - [Profiles vs. Accounts](Profiles%20vs%20Accounts)
 - [Upload designs programmatically](Upload-design-programmatically)
 - [Additional Resources](API%20Resources)
@@ -32,7 +28,10 @@
 **Integrating with Power Query**
 - [Overview](Power%20Query%20Overview)
 - [Vitruvi Functions](Power%20Query%20Vitruvi%20Functions)
-- [Custom Fields](Power%20Query%20Custom%20Fields)
+  - [Raw API Examples](Power%20Query%20Raw%20Examples)
+  - [_Query API Examples](Power%20Query%20_Query%20Examples)
+- [Content Types](Power%20Query%20Content%20Types)
+- [Working with Custom Fields](Power%20Query%20Custom%20Fields)
 - [Working with Regions](Power%20Query%20Flattening%20Regions)
-- [Performance](Power%20Query%20Performance)
+- [Working with Profiles and Accounts](Power%20Query%20Profiles)
 - [Additional Resources](Power%20Query%20Resources)
