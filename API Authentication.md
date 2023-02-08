@@ -20,7 +20,7 @@ To refresh the JWT token, the clients needs to send a POST with the refresh toke
 receiving an updated token if the token provided is still within the refresh window.
 
 ## 2. Access Token 
-Access token are encrypted tokens that are created by the [support team](mailto:support@vitruvi.cc) for special use cases, they don't expire unless being revoked by the support team. 
+Access token are encrypted tokens that are created by the [support team](mailto:support@vitruvisoftware.com) for special use cases, they don't expire unless being revoked by the support team. 
 Useful for service integrations that don't have capabilities to get a new token on each session. They are passed on each request with the `Authentication` header with `Bearer` on front:
 `Authorization: Bearer <Token>`
 
