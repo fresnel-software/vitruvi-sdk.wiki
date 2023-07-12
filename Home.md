@@ -1,33 +1,6 @@
-###
-###
-###
-###
-###
-###
-# UPDATE: This site has a new home!! For the latest API, SDK, PowerQuery and Integration documentation, please visit our new [Developers Portal](https://developers.vitruvi.cc).
-###
-###
-## This site is no longer updated and will be deprecated.
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
-###
+<br>
+# <br><br><br><br><br><br>UPDATE: This site has a new home!! For the latest API, SDK, PowerQuery and Integration documentation, please visit our new [Developers Portal](https://developers.vitruvi.cc). <br><br>This site is no longer updated and will be deprecated.<br><br><br><br><br><br><br><br><br><br>
+
 
 
 # Vitruvi Integration
