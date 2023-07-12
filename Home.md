@@ -1,3 +1,8 @@
+
+# UPDATE: This site has a new home!! For the latest API, SDK, PowerQuery and Integration documentation, please visit our new [Developers Portal](https://developers.vitruvi.cc).
+
+## This site is no longer updated and will be deprecated.
+
 # Vitruvi Integration
 
 Vitruvi data integration is provided through an open but secured set of RESTful web APIs. These APIs can be used for many purposes but are primarily used for ETL tools, integrating with ERP systems and for reporting through tools such as Power Query for Excel, Power BI.
