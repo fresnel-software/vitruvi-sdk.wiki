@@ -1,5 +1,5 @@
 # Obtaining the program configuration
-From the program sidebar (admin->network operator->program)
+From the program sidebar (admin->network operator->programs)
 
 <img width="404" alt="image" src="https://github.com/fresnel-software/vitruvi-sdk/assets/24325587/e421f965-8c84-4979-862d-25b286ea0f8f">
 
