@@ -1,6 +1,8 @@
 # Obtaining the program configuration
 From the program sidebar (admin->network operator->program)
-![image](https://github.com/fresnel-software/vitruvi-sdk/assets/24325587/7d3ba989-e66c-44a2-bf54-ffe89356c4a1)
+
+<img width="404" alt="image" src="https://github.com/fresnel-software/vitruvi-sdk/assets/24325587/e421f965-8c84-4979-862d-25b286ea0f8f">
+
 
 you can download the configuration file (json)
 
